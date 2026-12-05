@@ -45,6 +45,7 @@ Vagrant.configure("2") do |config|
       node.vm.provider "vmware_desktop" do |vmware|
         vmware.vmx["memsize"] = "3072"
         vmware.vmx["numvcpus"] = "3"
+        vmware.vmx["cpuid.corespersocket"] = "1"
       end
     end
   end
